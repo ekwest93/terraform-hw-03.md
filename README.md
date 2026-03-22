@@ -29,6 +29,7 @@
 
 
 Приложите скриншот входящих правил «Группы безопасности» в ЛК Yandex Cloud .
+<img width="1113" height="579" alt="image" src="https://github.com/user-attachments/assets/679258b2-cc19-44c3-9697-bcba705cc7ad" />
 
 ------
 
@@ -45,6 +46,8 @@ variable "each_vm" {
 4. ВМ из пункта 2.1 должны создаваться после создания ВМ из пункта 2.2.
 5. Используйте функцию file в local-переменной для считывания ключа ~/.ssh/id_rsa.pub и его последующего использования в блоке metadata, взятому из ДЗ 2.
 6. Инициализируйте проект, выполните код.
+<img width="1327" height="885" alt="image" src="https://github.com/user-attachments/assets/37418a82-2a1a-4edd-8c5a-9dd593c2adbc" />
+<img width="1584" height="407" alt="image" src="https://github.com/user-attachments/assets/9a19bba8-c8fc-43ef-8921-9aaeac615761" />
 
 ------
 
