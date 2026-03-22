@@ -30,3 +30,26 @@ variable "vpc_name" {
   default     = "develop"
   description = "VPC network&subnet name"
 }
+variable "each_vm" {
+  description = "List of VMs for databases with different specs"
+  type = list(object({
+    vm_name     = string
+    cpu         = number
+    ram         = number
+    disk_volume = number
+  }))
+  default = [
+    {
+      vm_name     = "main"
+      cpu         = 2
+      ram         = 4
+      disk_volume = 20
+    },
+    {
+      vm_name     = "replica"
+      cpu         = 4
+      ram         = 8
+      disk_volume = 30
+    }
+  ]
+}
