@@ -55,6 +55,8 @@ variable "each_vm" {
 
 1. Создайте 3 одинаковых виртуальных диска размером 1 Гб с помощью ресурса yandex_compute_disk и мета-аргумента count в файле **disk_vm.tf** .
 2. Создайте в том же файле **одиночную**(использовать count или for_each запрещено из-за задания №4) ВМ c именем "storage"  . Используйте блок **dynamic secondary_disk{..}** и мета-аргумент for_each для подключения созданных вами дополнительных дисков.
+<img width="1110" height="562" alt="image" src="https://github.com/user-attachments/assets/c4543730-99f1-4607-915f-0ed4fb7d1ce8" />
+<img width="1286" height="437" alt="image" src="https://github.com/user-attachments/assets/7fd33c57-4943-410c-8a4e-2e91158c7997" />
 
 ------
 
